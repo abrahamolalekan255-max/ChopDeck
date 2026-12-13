@@ -20,4 +20,4 @@ ChopDesk is built to provide a fast, reliable, and enjoyable food ordering exper
 🚧 Currently under development
 
 ## 👨‍💻 Developer
-Built with passion by **___ABDULMUEEZ___**
+Built with passion by **___CAB-DEV___**
